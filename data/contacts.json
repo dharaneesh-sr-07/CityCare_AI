@@ -1,0 +1,314 @@
+
+{
+  "erode": {
+    "municipality": "Erode City Municipal Corporation",
+    "email": "commr.erode@tn.gov.in",
+    "aliases": ["ஈரோடு", "Erode"]
+  },
+  "perundurai": {
+    "municipality": "Perundurai Municipality",
+    "email": "commr.perundurai@tn.gov.in",
+    "aliases": ["பெருந்துறை", "Perundurai", "Perundhurai"]
+  },
+  "bhavani": {
+    "municipality": "Bhavani Municipality",
+    "email": "commr.bhavani@tn.gov.in",
+    "aliases": ["பவானி", "Bhavani"]
+  },
+  "gobichettipalayam": {
+    "municipality": "Gobichettipalayam Municipality",
+    "email": "commr.gobi@tn.gov.in",
+    "aliases": ["கோபிசெட்டிபாளையம்", "கோபி", "Gobichettipalayam", "Gobi"]
+  },
+  "sathyamangalam": {
+    "municipality": "Sathyamangalam Municipality",
+    "email": "commr.sathyamangalam@tn.gov.in",
+    "aliases": ["சத்தியமங்கலம்", "Sathyamangalam", "Sathiyamangalam"]
+  },
+  "punjaipuliampatti": {
+    "municipality": "Punjai Puliampatti Municipality",
+    "email": "commr.punjaipuliampatti@tn.gov.in",
+    "aliases": ["புஞ்சை புளியம்பட்டி", "புஞ்சைபுளியம்பட்டி", "Punjai Puliampatti", "Puliampatti"]
+  },
+  "coimbatore": {
+    "municipality": "Coimbatore City Municipal Corporation",
+    "email": "commr.coimbatore@tn.gov.in",
+    "aliases": ["கோயம்புத்தூர்", "கோவை", "Coimbatore", "Covai"]
+  },
+  "chennai": {
+    "municipality": "Greater Chennai Corporation",
+    "email": "commissioner@chennaicorporation.gov.in",
+    "aliases": ["சென்னை", "Chennai", "Madras"]
+  },
+  "namakkal": {
+    "municipality": "Namakkal City Municipal Corporation",
+    "email": "commr.namakkal@tn.gov.in",
+    "aliases": ["நாமக்கல்", "Namakkal"]
+  },
+  "tiruchengode": {
+    "municipality": "Tiruchengode Municipality",
+    "email": "commr.tiruchengode@tn.gov.in",
+    "aliases": ["திருச்செங்கோடு", "Tiruchengode", "Tiruchengodu"]
+  },
+  "komarapalayam": {
+    "municipality": "Komarapalayam Municipality",
+    "email": "commr.komarapalayam@tn.gov.in",
+    "aliases": ["குமாரபாளையம்", "Komarapalayam", "Kumarapalayam"]
+  },
+  "rasipuram": {
+    "municipality": "Rasipuram Municipality",
+    "email": "commr.rasipuram@tn.gov.in",
+    "aliases": ["ராசிபுரம்", "Rasipuram"]
+  },
+  "pallipalayam": {
+    "municipality": "Pallipalayam Municipality",
+    "email": "commr.pallipalayam@tn.gov.in",
+    "aliases": ["பள்ளிபாளையம்", "Pallipalayam"]
+  },
+
+  "mettur": {
+    "municipality": "Mettur Municipality",
+    "email": "commr.mettur@tn.gov.in",
+    "aliases": ["Mettur"]
+  },
+  "attur": {
+    "municipality": "Attur Municipality",
+    "email": "commr.attur@tn.gov.in",
+    "aliases": ["Attur"]
+  },
+  "edappadi": {
+    "municipality": "Edappadi Municipality",
+    "email": "commr.idappadi@tn.gov.in",
+    "aliases": ["Edappadi", "Idappadi"]
+  },
+  "narasingapuram": {
+    "municipality": "Narasingapuram Municipality",
+    "email": "commr.narasingapuram@tn.gov.in",
+    "aliases": ["Narasingapuram"]
+  },
+  "edanganasalai": {
+    "municipality": "Edanganasalai Municipality",
+    "email": "commr.edanganasalai@tn.gov.in",
+    "aliases": ["Edanganasalai"]
+  },
+  "tharamangalam": {
+    "municipality": "Tharamangalam Municipality",
+    "email": "commr.tharamangalam@tn.gov.in",
+    "aliases": ["Tharamangalam"]
+  },
+  "valparai": {
+    "municipality": "Valparai Municipality",
+    "email": "commr.valparai@tn.gov.in",
+    "aliases": ["Valparai"]
+  },
+  "mettupalayam": {
+    "municipality": "Mettupalayam Municipality",
+    "email": "commr.mettupalayam@tn.gov.in",
+    "aliases": ["Mettupalayam"]
+  },
+  "karamadai": {
+    "municipality": "Karamadai Municipality",
+    "email": "commr.karamadai@tn.gov.in",
+    "aliases": ["Karamadai"]
+  },
+  "gudalurcbe": {
+    "municipality": "Gudalur Municipality (Coimbatore District)",
+    "email": "commr.gudalurcbe@tn.nic.in",
+    "aliases": ["Gudalur Coimbatore", "Gudalur CBE"]
+  },
+  "pollachi": {
+    "municipality": "Pollachi Municipality",
+    "email": "commr.pollachi@tn.gov.in",
+    "aliases": ["Pollachi"]
+  },
+  "karumathampatti": {
+    "municipality": "Karumathampatti Municipality",
+    "email": "commr.karumathampatti@tn.gov.in",
+    "aliases": ["Karumathampatti"]
+  },
+  "kulithalai": {
+    "municipality": "Kulithalai Municipality",
+    "email": "commr.kulithalai@tn.gov.in",
+    "aliases": ["Kulithalai"]
+  },
+  "pugalur": {
+    "municipality": "Pugalur Municipality",
+    "email": "commr.pugalur@tn.gov.in",
+    "aliases": ["Pugalur", "Punjaipugalur"]
+  },
+  "virudhunagar": {
+    "municipality": "Virudhunagar Municipality",
+    "email": "commr.virudhunagar@tn.gov.in",
+    "aliases": ["Virudhunagar"]
+  },
+  "thiruthangal": {
+    "municipality": "Thiruthangal Municipality",
+    "email": "commr.thiruthangal@tn.gov.in",
+    "aliases": ["Thiruthangal", "Tiruthangal"]
+  },
+  "srivilliputhur": {
+    "municipality": "Srivilliputhur Municipality",
+    "email": "commr.srivilliputhur@tn.gov.in",
+    "aliases": ["Srivilliputhur", "Srivilliputtur"]
+  },
+  "sivakasi": {
+    "municipality": "Sivakasi Municipality",
+    "email": "commr.sivakasi@tn.gov.in",
+    "aliases": ["Sivakasi"]
+  },
+  "sattur": {
+    "municipality": "Sattur Municipality",
+    "email": "commr.sattur@tn.gov.in",
+    "aliases": ["Sattur"]
+  },
+  "rajapalayam": {
+    "municipality": "Rajapalayam Municipality",
+    "email": "commr.rajapalayam@tn.gov.in",
+    "aliases": ["Rajapalayam"]
+  },
+  "aruppukkottai": {
+    "municipality": "Aruppukkottai Municipality",
+    "email": "commr.aruppukkottai@tn.gov.in",
+    "aliases": ["Aruppukkottai", "Aruppukottai"]
+  },
+  "gudalur_nilgiris": {
+    "municipality": "Gudalur Municipality (Nilgiris District)",
+    "email": "commr.gudalur-tpr@tn.gov.in",
+    "aliases": ["Gudalur Nilgiris"]
+  },
+  "nelliyalam": {
+    "municipality": "Nelliyalam Municipality",
+    "email": "commr.nelliyalam@tn.gov.in",
+    "aliases": ["Nelliyalam"]
+  },
+  "coonoor": {
+    "municipality": "Coonoor Municipality",
+    "email": "commr.coonoor@tn.gov.in",
+    "aliases": ["Coonoor"]
+  },
+  "udhagamandalam": {
+    "municipality": "Udhagamandalam Municipality",
+    "email": "commr.udhagamandalam@tn.gov.in",
+    "aliases": ["Udhagamandalam", "Ooty"]
+  },
+  "keelakarai": {
+    "municipality": "Keelakarai Municipality",
+    "email": "commr.keelakarai@tn.gov.in",
+    "aliases": ["Keelakarai"]
+  },
+  "rameswaram": {
+    "municipality": "Rameswaram Municipality",
+    "email": "commr.rameswaram@tn.gov.in",
+    "aliases": ["Rameswaram", "Rameshwaram"]
+  },
+  "paramakudi": {
+    "municipality": "Paramakudi Municipality",
+    "email": "commr.paramakudi@tn.gov.in",
+    "aliases": ["Paramakudi"]
+  },
+  "ramanathapuram": {
+    "municipality": "Ramanathapuram Municipality",
+    "email": "commr.ramanathapuram@tn.gov.in",
+    "aliases": ["Ramanathapuram", "Ramnad"]
+  },
+  "lalgudi": {
+    "municipality": "Lalgudi Municipality",
+    "email": "commr.lalgudi@tn.gov.in",
+    "aliases": ["Lalgudi"]
+  },
+  "musiri": {
+    "municipality": "Musiri Municipality",
+    "email": "commr.musiri@tn.gov.in",
+    "aliases": ["Musiri"]
+  },
+  "manapparai": {
+    "municipality": "Manapparai Municipality",
+    "email": "commr.manapparai@tn.gov.in",
+    "aliases": ["Manapparai"]
+  },
+  "thuraiyur": {
+    "municipality": "Thuraiyur Municipality",
+    "email": "commr.thuraiyur@tn.gov.in",
+    "aliases": ["Thuraiyur"]
+  },
+  "thuvakudi": {
+    "municipality": "Thuvakudi Municipality",
+    "email": "commr.thuvakudi@tn.gov.in",
+    "aliases": ["Thuvakudi", "Thuvakudy"]
+  },
+  "sengottai": {
+    "municipality": "Sengottai Municipality",
+    "email": "commr.sengottai@tn.gov.in",
+    "aliases": ["Sengottai", "Shencottah"]
+  },
+  "arcot": {
+    "municipality": "Arcot Municipality",
+    "email": "commr.arcot@tn.gov.in",
+    "aliases": ["Arcot"]
+  },
+  "udumalpettai": {
+    "municipality": "Udumalpettai Municipality",
+    "email": "commr.udumalpet@tn.gov.in",
+    "aliases": ["Udumalpettai", "Udumalpet"]
+  },
+  "nagapattinam": {
+    "municipality": "Nagapattinam Municipality",
+    "email": "commr.nagapattinam@tn.gov.in",
+    "aliases": ["Nagapattinam", "Nagapatinam"]
+  },
+  "theni": {
+    "municipality": "Theni-Allinagaram Municipality",
+    "email": "commr.theni@tn.gov.in",
+    "aliases": ["Theni", "Allinagaram"]
+  },
+  "usilampatti": {
+    "municipality": "Usilampatti Municipality",
+    "email": "commr.usilampatti@tn.gov.in",
+    "aliases": ["Usilampatti"]
+  },
+  "virudhachalam": {
+    "municipality": "Virudhachalam Municipality",
+    "email": "commr.virudhachalam@tn.gov.in",
+    "aliases": ["Virudhachalam", "Vriddhachalam"]
+  },
+  "vaniyambadi": {
+    "municipality": "Vaniyambadi Municipality",
+    "email": "commr.vaniyambadi@tn.gov.in",
+    "aliases": ["Vaniyambadi"]
+  },
+  "perambalur": {
+    "municipality": "Perambalur Municipality",
+    "email": "commr.perambalur@tn.gov.in",
+    "aliases": ["Perambalur"]
+  },
+  "chidambaram": {
+    "municipality": "Chidambaram Municipality",
+    "email": "commr.chidambaram@tn.gov.in",
+    "aliases": ["Chidambaram"]
+  },
+  "dindigul": {
+    "municipality": "Dindigul City Municipal Corporation",
+    "email": "commr.dindigul@tn.gov.in",
+    "aliases": ["Dindigul"]
+  },
+  "devakottai": {
+    "municipality": "Devakottai Municipality",
+    "email": "commr.devakkottai@tn.gov.in",
+    "aliases": ["Devakottai"]
+  },
+  "nellikuppam": {
+    "municipality": "Nellikuppam Municipality",
+    "email": "commr.nellikuppam@tn.gov.in",
+    "aliases": ["Nellikuppam"]
+  },
+  "mayiladuthurai": {
+    "municipality": "Mayiladuthurai Municipality",
+    "email": "commr.mayiladuthurai@tn.gov.in",
+    "aliases": ["Mayiladuthurai", "Mayavaram"]
+  },
+  "chinnamanur": {
+    "municipality": "Chinnamanur Municipality",
+    "email": "commr.chinnamanur@tn.gov.in",
+    "aliases": ["Chinnamanur"]
+  }
+}
