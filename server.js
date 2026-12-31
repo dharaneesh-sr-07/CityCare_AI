@@ -7,7 +7,7 @@ console.log(
 
 
 const express = require('express');
-const initSqlJs = require('sql.js');
+const initSqlJs = require('sql.js/dist/sql-wasm-inline.js');
 const multer = require('multer');
 const { v4: uuidv4 } = require('uuid');
 const path = require('path');
