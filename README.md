@@ -1,72 +1,145 @@
-# TN_FIX AI — Advanced Public Issue Reporting Platform
+# 🏙️ CityCare AI – Public Issue Intelligence
 
-A full-stack citizen reporting project built with HTML, CSS, JavaScript, Node.js, Express, MySQL, Gemini Vision and Leaflet/OpenStreetMap.
+**Smarter Cities Start with Citizens.**
 
-## Features
-- No citizen login or account creation.
-- GPS location capture, draggable/selectable map pin and reverse-geocoded address suggestion.
-- Photo upload (JPG/PNG/WEBP, 8 MB maximum).
-- Gemini multimodal AI analysis of issue text and uploaded photo.
-- AI-generated issue classification, visible photo observations, urgency, priority score, suggested department, public impact, recommended action and complaint draft.
-- Rule-based fallback if Gemini is not configured or unavailable (fallback does not inspect the image).
-- MySQL persistence and unique tracking reference.
-- Possible duplicate detection using category and nearby GPS coordinates (heuristic, not semantic image matching).
-- Citizen tracking page and aggregate dashboard.
-- Prefilled email / WhatsApp draft links; user must review and manually send.
+CityCare AI is an AI-powered civic issue reporting platform that helps citizens report public infrastructure problems such as damaged roads, overflowing garbage, water leakage, drainage issues, and streetlight failures.
 
-## Requirements
-- Node.js 18 or later (Node 20 LTS recommended).
-- MySQL 8.x.
-- Gemini API key for real AI and image understanding. Without it, the application uses a basic rule-based fallback.
-- Internet access for map tiles, reverse geocoding and Gemini API.
+The platform uses Artificial Intelligence to analyse reported issues, understand their impact, recommend priority levels, identify the responsible department, and prepare complaint messages for the appropriate municipal authority.
 
-## Run in VS Code
-1. Install Node.js and MySQL.
-2. Open this folder in VS Code and open a terminal.
-3. Run the SQL file in MySQL Workbench or MySQL CLI:
+🌐 **Live Demo:** https://city-care-ai.vercel.app/
 
-   ```sql
-   SOURCE /full/path/to/PUBLICFIX_AI/schema.sql;
-   ```
+---
 
-   Or open `schema.sql` in Workbench and execute it.
-4. Copy `.env.example` to `.env` and fill in your MySQL password and Gemini API key.
-5. Install dependencies:
+## 🚀 Key Features
 
-   ```bash
-   npm install
-   ```
-6. Start the app:
+### 1. Smart Issue Reporting
+- Report public problems without creating an account.
+- Enter citizen details and problem descriptions.
+- Select the appropriate issue category.
+- Upload photographs of public issues.
+- Generate a unique complaint reference number.
 
-   ```bash
-   npm start
-   ```
-7. Open `http://localhost:3000`.
+### 2. AI-Powered Issue Analysis
+- Powered by Google Gemini AI.
+- Analyse uploaded issue photographs.
+- Understand the reported problem.
+- Generate public impact summaries.
+- Estimate issue priority.
+- Identify the likely responsible department.
+- Generate structured complaint messages.
 
-## Gemini setup
-Create an API key in Google AI Studio and set `GEMINI_API_KEY` in `.env`. The default model is `gemini-2.0-flash`; change `GEMINI_MODEL` if your account uses another available model. Keep the key on the server only. Never place it in `public/app.js` or commit `.env` to GitHub.
+### 3. Voice-to-Text Reporting
+- Report problems using voice input.
+- Automatically identify the spoken language.
+- Convert speech into text.
+- Preserve the original language and script.
+- Supports multilingual reporting.
 
-## Important limitations and production checklist
-- **Official contacts are not guessed.** The citizen must enter a verified official email or WhatsApp number. Configure a verified directory / official integration before claiming automatic routing.
-- Email and WhatsApp links only prefill messages. They do not send automatically; the citizen presses Send.
-- Reverse geocoding is a suggestion. It does not prove the exact municipal boundary. Citizen must verify the municipality and address.
-- Tracking status is the status stored in this PUBLICFIX database, not the government's complaint status. Real government status requires an official API/integration.
-- The dashboard and status-update API are currently a project demo. Protect `/api/reports/:ref/status` with authentication and role-based authorisation before deployment. Add rate limiting, CAPTCHA/abuse controls, HTTPS, privacy notice, retention policy, secure backups and input moderation before public launch.
-- Citizen mobile numbers and uploaded images are personal data. Restrict access and do not expose them in public dashboards.
-- Duplicate detection currently checks same category within a small GPS bounding box and recent 30-day window; it is a possible-match signal, not proof of duplication.
-- GPS works on localhost or a secure HTTPS deployment and requires browser permission.
+### 4. GPS-Based Location Detection
+- Detect the citizen's current location using GPS.
+- Select a location directly on the map.
+- Identify the approximate address.
+- Detect the district and municipality.
 
-## Project structure
+### 5. Municipality Email Integration
+- Identify the relevant municipal authority.
+- Find the configured municipality email address.
+- Generate a prepared complaint email.
+- Open the user's email application with the complaint details pre-filled.
+- Citizens can review and send the email themselves.
 
-```text
-PUBLICFIX_AI/
+**Note:** CityCare AI does not automatically send emails.
+
+### 6. Complaint Tracking
+- Generate a unique reference ID for every report.
+- Track submitted complaints using the reference number.
+- View the latest available complaint status.
+
+### 7. Civic Insights Dashboard
+- View total submitted reports.
+- Monitor high-priority issues.
+- View ongoing and resolved reports.
+- Analyse reports by category.
+- View recent complaint activity.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | Backend API |
+| SQLite (sql.js) | Database |
+| Google Gemini AI | AI issue analysis and voice transcription |
+| Leaflet.js | Interactive maps |
+| GPS / Geolocation API | Location detection |
+| Vercel | Deployment |
+| GitHub | Version control |
+
+---
+
+## ⚙️ How It Works
+
+1. **Report:** A citizen enters the problem details and uploads a photograph.
+2. **Locate:** The platform detects the issue location using GPS or map selection.
+3. **Analyse:** Gemini AI analyses the issue and recommends its priority and department.
+4. **Prepare:** CityCare AI generates a structured complaint message.
+5. **Contact:** The citizen opens the prepared email and sends it after reviewing.
+6. **Track:** The citizen uses the reference number to track the report.
+
+---
+
+## 📁 Project Structure
+
+CityCare-AI/
+│
 ├── public/
 │   ├── index.html
 │   ├── styles.css
-│   └── app.js
-├── .env.example
-├── package.json
-├── schema.sql
+│   ├── app.js
+│   └── images/
+│
+├── data/
+│   ├── contacts.json
+│   └── publicfix.sqlite
+│
 ├── server.js
+├── package.json
+├── package-lock.json
+├── schema.sql
+├── .env
+├── .gitignore
 └── README.md
 ```
+
+## 🎯 Project Objective
+
+The main objective of CityCare AI is to make civic issue reporting easier, faster, and more accessible.
+
+Traditional complaint systems can be difficult to use and may require citizens to identify the correct department and prepare formal complaint messages themselves.
+
+CityCare AI simplifies this process through artificial intelligence, location detection, multilingual voice input, and complaint tracking.
+
+The project aims to encourage citizen participation and support smarter city management.
+
+---
+
+## 🔮 Future Enhancements
+
+- Real-time municipal authority integration.
+- Improved complaint status updates.
+- Advanced issue analytics.
+- More regional language support.
+- Automated notifications.
+- Better geographical issue visualisation.
+- Integration with official government grievance platforms.
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star on GitHub.
+
+**Making cities better, one report at a time.**
