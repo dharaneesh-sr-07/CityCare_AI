@@ -201,7 +201,7 @@ async function analyseWithGemini(data, file) {
     return fallbackAI(data);
   }
 
-  const model = process.env.GEMINI_MODEL || 'gemini-2.0-flash';
+ process.env.GEMINI_MODEL || 'gemini-3.8-flash'
 
   const prompt = `You are an AI assistant for a civic public issue reporting platform.
 
@@ -736,7 +736,7 @@ console.log('Current folder:', process.cwd());
     const audioBase64 = req.file.buffer.toString('base64');
 
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || 'gemini-2.0-flash'}:generateContent`,
+     `https://generativelanguage.googleapis.com/v1beta/models/${process.env.GEMINI_MODEL || 'gemini-3.8-flash'}:generateContent`,
       {
         method: 'POST',
         headers: {
